@@ -2,6 +2,10 @@
 
 ![Minyan Zayit Logotype](/src/assets/mz_logo.png)
 
+<!-- badges: start -->
+[![Deploy to GitHub Pages](https://github.com/minyan-zayit/minyan-zayit.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/minyan-zayit/minyan-zayit.github.io/actions/workflows/deploy.yml) [![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/badges/latest/active.svg) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+<!-- badges: end -->
+
 Website for Minyan Zayit, built in Astro, and deployed to GitHub Pages. Minyan Zayit...
 
 > is an anti-Zionist traditional egalitarian community based in Cambridge and Somerville, Massachusetts. We seek to be a welcoming space for Jews who oppose Israel's occupation of Palestinian lands, policies of apartheid, and ongoing genocide.
