@@ -3,6 +3,7 @@
 ![Minyan Zayit Logotype](/src/assets/mz_logo.png)
 
 <!-- badges: start -->
+
 [![Deploy to GitHub Pages](https://github.com/minyan-zayit/minyan-zayit.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/minyan-zayit/minyan-zayit.github.io/actions/workflows/deploy.yml) [![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/badges/latest/active.svg) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 <!-- badges: end -->
 
