@@ -1,5 +1,5 @@
-import { z } from 'astro/zod';
-import config from '../data/config.json';
+import { z } from "astro/zod";
+import config from "../data/config.json";
 
 export const icsSchema = z.object({
   id: z.string(),
@@ -13,8 +13,8 @@ export const icsSchema = z.object({
 
 export const calendarSchema = z.object({
   ics: z.url(),
-  public: z.url()
-})
+  public: z.url(),
+});
 
 export const configSchema = z.object({
   name: z.string(),
@@ -22,8 +22,8 @@ export const configSchema = z.object({
   donate: z.url(),
   newsletter: z.url(),
   email: z.email(),
-  calendar: calendarSchema
-})
+  calendar: calendarSchema,
+});
 
 export type SiteConfig = z.infer<typeof configSchema>;
 export type Ics = z.infer<typeof icsSchema>;
